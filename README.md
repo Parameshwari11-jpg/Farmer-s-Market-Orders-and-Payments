@@ -35,6 +35,11 @@ The project is organized into two main packages:
 <img width="1436" height="788" alt="Screenshot 2025-09-22 231251" src="https://github.com/user-attachments/assets/ac413228-fce4-4057-bc07-ff578c676d73" />
 <img width="1440" height="791" alt="Screenshot 2025-09-22 231308" src="https://github.com/user-attachments/assets/cca810a5-5816-441e-814a-32f8c2bb2d2d" />
 
+##UML CLASS DIAGRAM
+<img width="742" height="724" alt="Screenshot 2025-09-23 133401" src="https://github.com/user-attachments/assets/53d65700-8371-42d2-89b9-6ad6f6e1a102" />
+<img width="662" height="739" alt="Screenshot 2025-09-23 133504" src="https://github.com/user-attachments/assets/827b86bd-be18-4104-93f3-dc62a8681ed7" />
+<img width="502" height="707" alt="Screenshot 2025-09-23 133606" src="https://github.com/user-attachments/assets/265f8c66-4ff2-4422-a886-8c9cd481dd11" />
+
 ##Student Roll No and Name
 Roll Number:717823P137
 Name:Parameshwari R
