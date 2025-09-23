@@ -29,6 +29,7 @@ The project is organized into two main packages:
 6. Right-click the project → **Run As → Java Application**.
 
 ##Output Screenshots
+
 <img width="1438" height="797" alt="Screenshot 2025-09-22 231138" src="https://github.com/user-attachments/assets/6c1d7414-8d5b-45fd-a41c-3dfc33ba6562" />
 <img width="1437" height="798" alt="Screenshot 2025-09-22 231205" src="https://github.com/user-attachments/assets/cea33fef-68e6-41c6-8b7a-7c3f2c80a58b" />
 <img width="1438" height="789" alt="Screenshot 2025-09-22 231232" src="https://github.com/user-attachments/assets/e6eda08e-5ee4-4e2a-a7b3-5f77fc7e5ff3" />
@@ -36,10 +37,12 @@ The project is organized into two main packages:
 <img width="1440" height="791" alt="Screenshot 2025-09-22 231308" src="https://github.com/user-attachments/assets/cca810a5-5816-441e-814a-32f8c2bb2d2d" />
 
 ##UML CLASS DIAGRAM
-<img width="742" height="724" alt="Screenshot 2025-09-23 133401" src="https://github.com/user-attachments/assets/53d65700-8371-42d2-89b9-6ad6f6e1a102" />
-<img width="662" height="739" alt="Screenshot 2025-09-23 133504" src="https://github.com/user-attachments/assets/827b86bd-be18-4104-93f3-dc62a8681ed7" />
+
+<img width="502" height="708" alt="Screenshot 2025-09-23 134030" src="https://github.com/user-attachments/assets/f3412f3b-2cf5-45db-ac43-3fb7e1f34ee4" />
+<img width="504" height="708" alt="Screenshot 2025-09-23 134120" src="https://github.com/user-attachments/assets/8582aed0-cf6c-4c3c-bc06-793625adf71a" />
 <img width="502" height="707" alt="Screenshot 2025-09-23 133606" src="https://github.com/user-attachments/assets/265f8c66-4ff2-4422-a886-8c9cd481dd11" />
 
 ##Student Roll No and Name
+
 Roll Number:717823P137
 Name:Parameshwari R
